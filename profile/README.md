@@ -1,6 +1,6 @@
 # SII-inpac-Chuangqi
 
-DarkSHINE experiment — SII (Shanghai Innovation Institute) × INPAC collaboration.
+DarkSHINE, CEPC, and LHC — agentic AI workflows, SII (Shanghai Innovation Institute) × INPAC collaboration.
 
 ## Repositories
 
